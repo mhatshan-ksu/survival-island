@@ -7,5 +7,5 @@ A first-person combat game that runs in the browser (Three.js): seven stages, fi
 ## Credits
 
 - Props, textures and sky: [Poly Haven](https://polyhaven.com), CC0.
-- Soldier character and animations: `Soldier.glb` from the [three.js examples](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf), originally from Adobe Mixamo. Not covered by CC0.
+- Soldier character and animations: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) (Military_Male_04), MIT, recoloured and converted. License text: `assets/sol.txt`.
 - 3D engine: [three.js](https://threejs.org), MIT.
