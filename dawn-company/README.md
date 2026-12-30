@@ -1,8 +1,8 @@
 # سريّة الفجر | Dawn Company
 
-لعبة قتال من منظور الشخص الأول تعمل داخل المتصفح: سبع مراحل، خمسة أسلحة، ووضع صمود بلا نهاية.
+لعبة قتال من منظور الشخص الأول تعمل داخل المتصفح: ميدان تدريب، سبع مراحل، خمسة أسلحة، ووضع صمود بلا نهاية.
 
-A first-person combat game that runs in the browser (Three.js): seven stages, five weapons and an endless mode.
+A first-person combat game that runs in the browser (Three.js): a training yard, seven stages, five weapons and an endless mode.
 
 ## Credits
 
